@@ -1,0 +1,6 @@
+# Building Trailblaze
+
+```
+./gradlew build
+
+```
